@@ -1,0 +1,3 @@
+Linea 1: Hola desde C++
+Linea 2: Aprendiendo archivos
+Linea 3: fstream es poderoso

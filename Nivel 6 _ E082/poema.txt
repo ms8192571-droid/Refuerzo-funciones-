@@ -1,0 +1,4 @@
+Las rosas son rojas
+El mar es profundo
+El codigo es logica
+C++ es poderoso
